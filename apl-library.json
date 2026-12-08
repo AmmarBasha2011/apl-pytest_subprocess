@@ -1,0 +1,20 @@
+{
+  "name": "pytest_subprocess",
+  "package": "pytest-subprocess",
+  "version": "1.0.0",
+  "title": "مكتبة pytest_subprocess — مكتبة pytest_subprocess للغة APL للغة APL",
+  "description": "مكتبة pytest_subprocess للغة APL. كلمات عربية للغة APL تلف حزمة pytest_subprocess.",
+  "entry": "pytest_subprocess_funcs.py",
+  "license": "PSF-2.0",
+  "python": ">=3.9",
+  "requires": [
+    "pytest-subprocess"
+  ],
+  "libraries": [],
+  "keywords": [
+    "apl",
+    "arabic",
+    "pytest_subprocess"
+  ],
+  "homepage": "https://github.com/AmmarBasha2011/apl-pytest_subprocess"
+}
